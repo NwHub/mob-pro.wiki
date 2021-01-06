@@ -1,1 +1,4 @@
-Welcome to the mob-pro wiki!
+# 参加する事前準備
+- Gitのインストール
+- Nodeのインストール
+- VSCodeのインストール
